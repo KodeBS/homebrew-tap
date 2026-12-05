@@ -1,6 +1,6 @@
 cask "kodebs-homelab" do
-  version "0.2.0"
-  sha256 "7d7f03bb3a4762960eede72ebdc1d6400670124c672badd16883d2e0778f1896"
+  version "0.2.1"
+  sha256 "7425e7588c6ffb58c4723d415f7dad2c3b88865c1002a975e473fe492789c698"
 
   url "https://github.com/KodeBS/homebrew-tap/releases/download/v#{version}/KodeBS-Homelab-#{version}-arm64.dmg"
   name "KodeBS Homelab"
